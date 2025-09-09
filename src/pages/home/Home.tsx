@@ -9,7 +9,7 @@ function Home() {
                             Seja Bem Vindo!
                         </h2>
                         <p className='text-xl'>
-                            Escreva a Categoria 
+                            Farmácia Martins - Sua saúde em primeiro lugar.
                         </p>
 
                         <div className="flex justify-around gap-4">
